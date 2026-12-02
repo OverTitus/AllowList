@@ -379,6 +379,7 @@
     "subathon-overlay": {
       "enabled": true,
       "allowedChannels": [
+        "akitsunevt",
         "Bunnymom85",
         "Lisa_Mac",
         "Angiecandii",
