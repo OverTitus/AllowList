@@ -408,6 +408,7 @@
     "snow-overlay": {
       "enabled": true,
       "allowedChannels": [
+        "twizlette",
         "DankDoctorGreen",
         "kizzzat",
         "Angelcandy_115",
